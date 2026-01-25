@@ -34,12 +34,11 @@ export function Navigation() {
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 group">
-          <div className="bg-primary text-primary-foreground p-2 rounded-full transition-transform group-hover:scale-110">
-            <Coffee className="h-6 w-6" />
-          </div>
-          <span className={`text-2xl font-bold font-display tracking-tight transition-colors ${isScrolled ? "text-primary" : "text-white"}`}>
-            Cafferri<span className="text-accent">.</span>
-          </span>
+          <img 
+            src="/logo.jpg" 
+            alt="Cafferri Logo" 
+            className="h-10 w-auto transition-transform group-hover:scale-105"
+          />
         </Link>
 
         {/* Desktop Nav */}
@@ -78,10 +77,11 @@ export function Navigation() {
           <SheetContent side="right" className="w-[300px] bg-background border-l-primary/10">
             <div className="flex flex-col gap-8 mt-10">
               <div className="flex items-center gap-2 mb-4">
-                <div className="bg-primary text-primary-foreground p-2 rounded-full">
-                  <Coffee className="h-5 w-5" />
-                </div>
-                <span className="text-xl font-bold font-display text-primary">Cafferri Store</span>
+                <img 
+                  src="/logo.jpg" 
+                  alt="Cafferri Logo" 
+                  className="h-12 w-auto"
+                />
               </div>
               <nav className="flex flex-col gap-4">
                 {navLinks.map((link) => (

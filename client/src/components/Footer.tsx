@@ -9,9 +9,11 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center gap-2">
-              <div className="bg-white/10 p-2 rounded-full">
-                <Coffee className="h-6 w-6 text-accent" />
-              </div>
+              <img 
+                src="/logo.jpg" 
+                alt="Cafferri Logo" 
+                className="h-12 w-auto bg-white rounded-md p-1"
+              />
               <span className="text-2xl font-bold font-display">Cafferri Store</span>
             </div>
             <p className="text-primary-foreground/80 leading-relaxed">

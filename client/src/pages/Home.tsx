@@ -39,7 +39,7 @@ export default function Home() {
           {/* Coffee beans background with overlay */}
           <div className="absolute inset-0 bg-black/60 z-10" />
           <img 
-            src="/hero.jpg" 
+            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1920&auto=format&fit=crop&q=80" 
             alt="Coffee Hero" 
             className="w-full h-full object-cover"
           />
@@ -187,8 +187,8 @@ export default function Home() {
         <div className="md:w-1/2 h-[400px] md:h-auto relative min-h-[400px]">
            {/* Store interior stock photo */}
           <img 
-            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200&auto=format&fit=crop&q=80" 
-            alt="Store Interior" 
+            src="/hero.jpg" 
+            alt="Cafferri Store" 
             className="absolute inset-0 w-full h-full object-cover"
           />
         </div>

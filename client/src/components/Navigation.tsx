@@ -37,7 +37,7 @@ export function Navigation() {
           <img 
             src="/logo.jpg" 
             alt="Cafferri Logo" 
-            className="h-10 w-auto transition-transform group-hover:scale-105"
+            className="h-10 w-10 rounded-full object-cover transition-transform group-hover:scale-105"
           />
         </Link>
 
@@ -80,7 +80,7 @@ export function Navigation() {
                 <img 
                   src="/logo.jpg" 
                   alt="Cafferri Logo" 
-                  className="h-12 w-auto"
+                  className="h-12 w-12 rounded-full object-cover"
                 />
               </div>
               <nav className="flex flex-col gap-4">

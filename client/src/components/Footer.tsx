@@ -12,7 +12,7 @@ export function Footer() {
               <img 
                 src="/logo.jpg" 
                 alt="Cafferri Logo" 
-                className="h-12 w-auto bg-white rounded-md p-1"
+                className="h-12 w-12 rounded-full object-cover bg-white p-1"
               />
               <span className="text-2xl font-bold font-display">Cafferri Store</span>
             </div>

@@ -61,3 +61,15 @@
 html {
   scroll-behavior: smooth;
 }
+
+/* Fix text selection on dark backgrounds */
+.bg-primary ::selection,
+.bg-primary::selection {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: white;
+}
+
+section[class*="bg-primary"] ::selection {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: white;
+}

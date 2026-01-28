@@ -37,7 +37,7 @@ export function Navigation() {
           <img 
             src="/logo.jpg" 
             alt="Cafferri Logo" 
-            className="h-10 w-10 rounded-full object-cover transition-transform group-hover:scale-105"
+            className="h-20 w-20 rounded-full object-cover transition-transform group-hover:scale-105"
           />
         </Link>
 

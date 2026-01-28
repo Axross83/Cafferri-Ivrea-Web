@@ -59,7 +59,7 @@ export default function Home() {
               <span className="text-accent italic">a casa tua</span>
             </h1>
             <p className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto mb-10 font-light leading-relaxed">
-              Scopri la nostra selezione premium di cialde, capsule e caffè in grani. 
+              Scopri la nostra selezione premium di cialde, capsule e caffè in grani.<br />
               Gusto autentico, servizio personalizzato.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -189,7 +189,7 @@ export default function Home() {
           <img 
             src="/hero.jpg" 
             alt="Cafferri Store" 
-            className="absolute inset-0 w-full h-full object-cover"
+            className="absolute inset-0 w-full h-full object-contain bg-secondary"
           />
         </div>
         <div className="md:w-1/2 bg-background p-12 md:p-24 flex flex-col justify-center">

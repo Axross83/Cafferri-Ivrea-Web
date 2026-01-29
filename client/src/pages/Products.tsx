@@ -125,19 +125,35 @@ export default function Products() {
           {/* Other tabs would be similar logic */}
           <TabsContent value="capsule" className="mt-0">
             <div className="space-y-12">
-              {/* Featured Cialde Section */}
-              <div className="bg-secondary rounded-2xl overflow-hidden">
-                <div className="grid md:grid-cols-2 gap-0">
-                  <div className="h-64 md:h-80">
+              {/* Featured Capsule & Cialde Boxes Side by Side */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {/* Capsule Box */}
+                <div className="bg-secondary rounded-2xl overflow-hidden">
+                  <div className="h-48">
+                    <img 
+                      src="https://images.unsplash.com/photo-1571314963384-06788b770519?w=800&auto=format&fit=crop&q=60" 
+                      alt="Capsule Compatibili" 
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div className="p-6">
+                    <h3 className="text-xl font-display font-bold text-primary mb-2">Capsule compatibili</h3>
+                    <p className="text-muted-foreground">Ampia scelta di capsule compatibili Nespresso, Lavazza e Dolce Gusto.</p>
+                  </div>
+                </div>
+
+                {/* Cialde Box */}
+                <div className="bg-secondary rounded-2xl overflow-hidden">
+                  <div className="h-48">
                     <img 
                       src="/cialde.jpg" 
                       alt="Cialde Compostabili" 
                       className="w-full h-full object-cover"
                     />
                   </div>
-                  <div className="p-8 md:p-12 flex flex-col justify-center">
-                    <h3 className="text-2xl md:text-3xl font-display font-bold text-primary mb-4">Cialde compostabili delle migliori marche</h3>
-                    <p className="text-muted-foreground text-lg">Cialde ESE 44mm biodegradabili e compostabili. Rispetta l'ambiente senza rinunciare al gusto autentico del vero espresso italiano.</p>
+                  <div className="p-6">
+                    <h3 className="text-xl font-display font-bold text-primary mb-2">Cialde compostabili delle migliori marche</h3>
+                    <p className="text-muted-foreground">Cialde ESE 44mm biodegradabili. Il gusto autentico del vero espresso italiano.</p>
                   </div>
                 </div>
               </div>

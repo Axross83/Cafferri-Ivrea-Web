@@ -55,8 +55,8 @@ export default function Contact() {
           >
             Contattaci
           </motion.h1>
-          <p className="text-white/80 max-w-2xl mx-auto text-lg">
-            Siamo a tua disposizione per qualsiasi informazione sui nostri prodotti o servizi.
+          <p className="text-white/80 max-w-2xl mx-auto text-xl md:text-2xl">
+            Siamo a tua disposizione per qualsiasi informazione sui nostri prodotti o servizi
           </p>
         </div>
       </div>

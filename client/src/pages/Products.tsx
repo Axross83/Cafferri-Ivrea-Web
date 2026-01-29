@@ -77,84 +77,39 @@ export default function Products() {
 
       {/* Content */}
       <div className="container mx-auto px-4 md:px-6 py-16">
-        <Tabs defaultValue="all" className="w-full">
+        <Tabs defaultValue="caffe" className="w-full">
           <div className="flex justify-center mb-12">
             <TabsList className="bg-secondary/50 p-1 rounded-full border border-border">
-              <TabsTrigger value="all" className="rounded-full px-6 data-[state=active]:bg-white data-[state=active]:text-primary">Tutti</TabsTrigger>
-              <TabsTrigger value="caffe" className="rounded-full px-6 data-[state=active]:bg-white data-[state=active]:text-primary">Caffè</TabsTrigger>
-              <TabsTrigger value="capsule" className="rounded-full px-6 data-[state=active]:bg-white data-[state=active]:text-primary">Capsule & Cialde</TabsTrigger>
+              <TabsTrigger value="caffe" className="rounded-full px-6 data-[state=active]:bg-white data-[state=active]:text-primary">Grani</TabsTrigger>
+              <TabsTrigger value="capsule" className="rounded-full px-6 data-[state=active]:bg-white data-[state=active]:text-primary">Cialde</TabsTrigger>
               <TabsTrigger value="macchine" className="rounded-full px-6 data-[state=active]:bg-white data-[state=active]:text-primary">Macchine</TabsTrigger>
             </TabsList>
           </div>
-
-          <TabsContent value="all" className="mt-0">
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {isLoading ? (
-                [...Array(6)].map((_, i) => (
-                  <div key={i} className="space-y-4">
-                    <Skeleton className="h-64 w-full rounded-2xl" />
-                    <Skeleton className="h-4 w-2/3" />
-                    <Skeleton className="h-4 w-full" />
-                  </div>
-                ))
-              ) : (
-                displayProducts.map((product, idx) => (
-                  <ProductCard 
-                    key={idx}
-                    title={product.name}
-                    description={product.description}
-                    image={product.imageUrl}
-                    category={product.category}
-                    delay={idx % 3}
-                  />
-                ))
-              )}
-            </div>
-          </TabsContent>
           
           <TabsContent value="caffe" className="mt-0">
              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {displayProducts
-                  .filter(p => p.category.toLowerCase().includes('caffè') || p.category.toLowerCase().includes('beans'))
+                  .filter(p => p.category.toLowerCase().includes('caffè') || p.category.toLowerCase().includes('grani'))
                   .map((product, idx) => (
                     <ProductCard key={idx} title={product.name} description={product.description} image={product.imageUrl} category={product.category} />
                 ))}
              </div>
           </TabsContent>
 
-          {/* Other tabs would be similar logic */}
           <TabsContent value="capsule" className="mt-0">
             <div className="space-y-12">
-              {/* Featured Capsule & Cialde Boxes Side by Side */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {/* Capsule Box */}
-                <div className="bg-secondary rounded-2xl overflow-hidden">
-                  <div className="h-48">
-                    <img 
-                      src="https://images.unsplash.com/photo-1571314963384-06788b770519?w=800&auto=format&fit=crop&q=60" 
-                      alt="Capsule Compatibili" 
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <div className="p-6">
-                    <h3 className="text-xl font-display font-bold text-primary mb-2">Capsule compatibili</h3>
-                    <p className="text-muted-foreground">Ampia scelta di capsule compatibili Nespresso, Lavazza e Dolce Gusto.</p>
-                  </div>
+              {/* Featured Cialde Box */}
+              <div className="bg-secondary rounded-2xl overflow-hidden max-w-lg">
+                <div className="h-48">
+                  <img 
+                    src="/cialde.jpg" 
+                    alt="Cialde Compostabili" 
+                    className="w-full h-full object-cover"
+                  />
                 </div>
-
-                {/* Cialde Box */}
-                <div className="bg-secondary rounded-2xl overflow-hidden">
-                  <div className="h-48">
-                    <img 
-                      src="/cialde.jpg" 
-                      alt="Cialde Compostabili" 
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <div className="p-6">
-                    <h3 className="text-xl font-display font-bold text-primary mb-2">Cialde compostabili delle migliori marche</h3>
-                    <p className="text-muted-foreground">Cialde ESE 44mm biodegradabili. Il gusto autentico del vero espresso italiano.</p>
-                  </div>
+                <div className="p-6">
+                  <h3 className="text-xl font-display font-bold text-primary mb-2">Cialde compostabili delle migliori marche</h3>
+                  <p className="text-muted-foreground">Cialde ESE 44mm biodegradabili. Il gusto autentico del vero espresso italiano.</p>
                 </div>
               </div>
 

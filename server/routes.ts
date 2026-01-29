@@ -4,6 +4,7 @@ import { storage } from "./storage";
 import { api } from "@shared/routes";
 import { z } from "zod";
 import { insertMessageSchema } from "@shared/schema";
+import { sendContactEmail } from "./sendgrid";
 
 export async function registerRoutes(
   httpServer: Server,
@@ -19,6 +20,13 @@ export async function registerRoutes(
     try {
       const input = insertMessageSchema.parse(req.body);
       const message = await storage.createMessage(input);
+      
+      try {
+        await sendContactEmail(input.name, input.email, input.message);
+      } catch (emailErr) {
+        console.error("Failed to send email:", emailErr);
+      }
+      
       res.status(200).json(message);
     } catch (err) {
       if (err instanceof z.ZodError) {

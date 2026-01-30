@@ -4,7 +4,7 @@ import { storage } from "./storage";
 import { api } from "@shared/routes";
 import { z } from "zod";
 import { insertMessageSchema } from "@shared/schema";
-import { sendContactEmail } from "./sendgrid";
+import { sendContactEmail } from "./resend";
 
 export async function registerRoutes(
   httpServer: Server,

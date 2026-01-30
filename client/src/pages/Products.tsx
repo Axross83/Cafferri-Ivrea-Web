@@ -63,6 +63,7 @@ export default function Products() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             className="text-4xl md:text-6xl font-display font-bold mb-4"
+            style={{ color: '#FFF8E1' }}
           >
             I Nostri Prodotti
           </motion.h1>
@@ -106,7 +107,7 @@ export default function Products() {
                 <div className="bg-secondary rounded-2xl overflow-hidden">
                   <div className="h-48">
                     <img 
-                      src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800&auto=format&fit=crop&q=60" 
+                      src="https://images.unsplash.com/photo-1611564494260-6f21b80af7ea?w=800&auto=format&fit=crop&q=60" 
                       alt="Capsule Compatibili" 
                       className="w-full h-full object-cover"
                     />

@@ -57,7 +57,7 @@ export default function Products() {
       {/* Header */}
       <div className="relative pt-32 pb-16 text-white text-center">
         <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/prodotti.jpg')" }}></div>
-        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="absolute inset-0 bg-black/70"></div>
         <div className="container mx-auto px-4 relative z-10">
           <motion.h1 
             initial={{ opacity: 0, y: -20 }}

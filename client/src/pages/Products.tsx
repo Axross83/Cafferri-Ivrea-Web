@@ -57,7 +57,7 @@ export default function Products() {
       {/* Header */}
       <div className="relative pt-32 pb-16 text-white text-center">
         <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/prodotti.jpg')" }}></div>
-        <div className="absolute inset-0 bg-primary/70"></div>
+        <div className="absolute inset-0 bg-black/60"></div>
         <div className="container mx-auto px-4 relative z-10">
           <motion.h1 
             initial={{ opacity: 0, y: -20 }}
@@ -106,7 +106,7 @@ export default function Products() {
                 <div className="bg-secondary rounded-2xl overflow-hidden">
                   <div className="h-48">
                     <img 
-                      src="https://images.unsplash.com/photo-1571314963384-06788b770519?w=800&auto=format&fit=crop&q=60" 
+                      src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800&auto=format&fit=crop&q=60" 
                       alt="Capsule Compatibili" 
                       className="w-full h-full object-cover"
                     />
@@ -149,8 +149,8 @@ export default function Products() {
                     />
                   </div>
                   <div className="p-8 md:p-12 flex flex-col justify-center">
-                    <h3 className="text-2xl md:text-3xl font-display font-bold text-primary mb-4">Macchine per Cialde FROG</h3>
-                    <p className="text-muted-foreground text-lg">Design italiano iconico e prestazioni professionali. La macchina FROG per cialde ESE è sinonimo di qualità, affidabilità e un caffè sempre perfetto.</p>
+                    <h3 className="text-2xl md:text-3xl font-display font-bold text-primary mb-4">Macchine per Cialde e Capsule</h3>
+                    <p className="text-muted-foreground text-lg">Design italiano iconico e prestazioni professionali. Le nostre macchine compatibili per cialde e capsule sono sinonimo di qualità, affidabilità per un caffè sempre perfetto.</p>
                   </div>
                 </div>
               </div>

@@ -11,7 +11,7 @@ export default function About() {
       {/* Hero */}
       <div className="relative pt-32 pb-24 overflow-hidden">
         <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/arance.jpg')" }}></div>
-        <div className="absolute inset-0 bg-primary/70"></div>
+        <div className="absolute inset-0 bg-black/60"></div>
         <div className="container mx-auto px-4 md:px-6 relative z-10">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}

@@ -1,0 +1,44 @@
+2026-01-29 23:29:11.50
+f0b23e3b
+User
+10:29:11 PM [express] serving on port 5000
+2026-01-30 00:49:50.21
+f0b23e3b
+User
+11:49:50 PM [express] GET /api/products 304 in 198ms :: [{"id":1,"name":"Miscela Napoli - Cialde ESE 44mm","description":"Gusto forte e deciso, cremosità persistente. La vera tradizione napoletana.","category":"pods","imageUrl":"/capsules.jpg"},{"id":2,"name":"Capsule Compatibili Nespresso - Intenso","description":"Un espresso corposo con note di cioccolato fondente.","category":"capsules","imageUrl":"/capsules.jpg"},{"id":3,"name":"Caffè in Grani - Miscela Bar 1kg","description":"Selezione pregiata di Arabica e Robusta per un caffè da bar a casa tua.","category":"beans","imageUrl":"/beans.jpg"},{"id":4,"name":"Macchina a Cialde - Modello Base","description":"Semplice, robusta e affidabile. L'ideale per un caffè perfetto ogni volta.","category":"machines","imageUrl":"/machines.jpg"}]
+2026-01-30 01:11:53.14
+f0b23e3b
+User
+12:11:53 AM [express] GET /api/products 304 in 575ms :: [{"id":1,"name":"Miscela Napoli - Cialde ESE 44mm","description":"Gusto forte e deciso, cremosità persistente. La vera tradizione napoletana.","category":"pods","imageUrl":"/capsules.jpg"},{"id":2,"name":"Capsule Compatibili Nespresso - Intenso","description":"Un espresso corposo con note di cioccolato fondente.","category":"capsules","imageUrl":"/capsules.jpg"},{"id":3,"name":"Caffè in Grani - Miscela Bar 1kg","description":"Selezione pregiata di Arabica e Robusta per un caffè da bar a casa tua.","category":"beans","imageUrl":"/beans.jpg"},{"id":4,"name":"Macchina a Cialde - Modello Base","description":"Semplice, robusta e affidabile. L'ideale per un caffè perfetto ogni volta.","category":"machines","imageUrl":"/machines.jpg"}]
+2026-01-30 01:35:05.19
+f0b23e3b
+System
+system: received signal terminated
+2026-01-30 01:35:05.19
+f0b23e3b
+System
+command finished with error [node ./dist/index.cjs]: signal: terminated
+2026-01-30 01:35:05.20
+f0b23e3b
+System
+main done, exiting
+2026-01-30 01:35:18.73
+f0b23e3b
+System
+starting up user application
+2026-01-30 01:35:18.73
+f0b23e3b
+System
+metasidecar: loaded enterprise status from environment is_enterprise=false
+2026-01-30 01:35:18.73
+f0b23e3b
+System
+forwarding local port 5000 to external port 80 (mapped as 1104)
+2026-01-30 01:35:19.85
+f0b23e3b
+User
+12:35:19 AM [express] serving on port 5000
+2026-01-30 01:50:44.05
+f0b23e3b
+User
+12:50:44 AM [express] GET /api/products 200 in 630ms :: [{"id":1,"name":"Miscela Napoli - Cialde ESE 44mm","description":"Gusto forte e deciso, cremosità persistente. La vera tradizione napoletana.","category":"pods","imageUrl":"/capsules.jpg"},{"id":2,"name":"Capsule Compatibili Nespresso - Intenso","description":"Un espresso corposo con note di cioccolato fondente.","category":"capsules","imageUrl":"/capsules.jpg"},{"id":3,"name":"Caffè in Grani - Miscela Bar 1kg","description":"Selezione pregiata di Arabica e Robusta per un caffè da bar a casa tua.","category":"beans","imageUrl":"/beans.jpg"},{"id":4,"name":"Macchina a Cialde - Modello Base","description":"Semplice, robusta e affidabile. L'ideale per un caffè perfetto ogni volta.","category":"machines","imageUrl":"/machines.jpg"}]

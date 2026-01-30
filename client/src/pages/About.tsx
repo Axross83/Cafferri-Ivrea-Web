@@ -9,8 +9,9 @@ export default function About() {
       <Navigation />
 
       {/* Hero */}
-      <div className="relative pt-32 pb-24 bg-primary overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+      <div className="relative pt-32 pb-24 overflow-hidden">
+        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/arance.jpg')" }}></div>
+        <div className="absolute inset-0 bg-primary/70"></div>
         <div className="container mx-auto px-4 md:px-6 relative z-10">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}

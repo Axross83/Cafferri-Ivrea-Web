@@ -55,8 +55,10 @@ export default function Products() {
       <Navigation />
       
       {/* Header */}
-      <div className="bg-primary pt-32 pb-16 text-white text-center">
-        <div className="container mx-auto px-4">
+      <div className="relative pt-32 pb-16 text-white text-center">
+        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/prodotti.jpg')" }}></div>
+        <div className="absolute inset-0 bg-primary/70"></div>
+        <div className="container mx-auto px-4 relative z-10">
           <motion.h1 
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -131,13 +133,6 @@ export default function Products() {
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {displayProducts
-                  .filter(p => p.category.toLowerCase().includes('capsule') || p.category.toLowerCase().includes('cialde'))
-                  .map((product, idx) => (
-                    <ProductCard key={idx} title={product.name} description={product.description} image={product.imageUrl} category={product.category} />
-                ))}
-              </div>
             </div>
           </TabsContent>
           
@@ -148,8 +143,8 @@ export default function Products() {
                 <div className="grid md:grid-cols-2 gap-0">
                   <div className="h-64 md:h-80">
                     <img 
-                      src="/frog-machine.jpg" 
-                      alt="Macchina Frog per Cialde" 
+                      src="/macchina.jpg" 
+                      alt="Macchina per Caffè" 
                       className="w-full h-full object-cover"
                     />
                   </div>

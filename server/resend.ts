@@ -43,13 +43,10 @@ export async function getUncachableResendClient() {
 }
 
 export async function sendContactEmail(name: string, email: string, message: string) {
-  const { client, fromEmail } = await getUncachableResendClient();
+  const { client } = await getUncachableResendClient();
   
-  // Use verified domain email or fallback to Resend test domain
-  // Once you verify capsulecaffeivrea.com in Resend, change this to: info@capsulecaffeivrea.com
-  const senderEmail = fromEmail && fromEmail.includes('@') && fromEmail.split('@')[1] 
-    ? fromEmail 
-    : 'onboarding@resend.dev';
+  // Using verified domain email
+  const senderEmail = 'info@capsulecaffeivrea.com';
   
   await client.emails.send({
     from: senderEmail,

@@ -173,11 +173,14 @@ export default function Home() {
             </div>
           </div>
           <blockquote className="text-2xl md:text-4xl font-display font-medium leading-tight mb-8 max-w-4xl mx-auto">
-            "Il miglior caffè di Ivrea! Personale gentilissimo e prodotti di altissima qualità. Consigliatissimo per chi cerca l'eccellenza."
+            "Negozio molto fornito, personale gentile e competente."
           </blockquote>
+          <p className="text-white/70 text-lg italic mb-8 max-w-2xl mx-auto">
+            "Sempre disponibile e attento, lavora con passione e grande precisione."
+          </p>
           <div className="flex flex-col items-center">
-            <p className="font-bold text-lg">Punteggio 4.8/5</p>
-            <p className="text-white/60 text-sm">su Restaurant Guru & Foodyas</p>
+            <p className="font-bold text-lg">Punteggio 4.5/5</p>
+            <p className="text-white/60 text-sm">22 recensioni su Google Maps</p>
           </div>
         </div>
       </section>
